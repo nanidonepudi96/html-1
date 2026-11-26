@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bean &amp; Brew Café</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, "Times New Roman", serif; line-height: 1.6; color: #2b2118; background: #fbf7f2; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+  /* Navigation */
+  header { background: #3b2416; color: #fff; position: sticky; top: 0; z-index: 5; }
+  nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 14px 20px; max-width: 1000px; margin: 0 auto; }
+  .logo { font-size: 1.4rem; font-weight: bold; }
+  nav ul { list-style: none; display: flex; gap: 20px; flex-wrap: wrap; }
+  nav a:hover, nav a:focus { color: #f0b86e; }
+
+  /* Hero */
+  .hero { background: linear-gradient(135deg, #3b2416, #7a4a2a); color: #fff; text-align: center; padding: 90px 20px; }
+  .hero h1 { font-size: 2.8rem; margin-bottom: 10px; }
+  .hero p { max-width: 520px; margin: 0 auto 24px; }
+  .btn { display: inline-block; background: #f0b86e; color: #3b2416; padding: 12px 26px; border-radius: 6px; font-weight: bold; }
+  .btn:hover { background: #fff; }
+
+  section { padding: 60px 0; }
+  h2 { font-size: 2rem; margin-bottom: 24px; color: #3b2416; text-align: center; }
+
+  /* Menu */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .card { background: #fff; border: 1px solid #e6d9c9; border-radius: 10px; padding: 20px; text-align: center; }
+  .card .icon { font-size: 2.6rem; }
+  .card h3 { margin: 8px 0 4px; }
+  .price { color: #a8571c; font-weight: bold; }
+
+  /* Specials */
+  .special { background: #3b2416; color: #fff; }
+  .special h2 { color: #f0b86e; }
+  .special .card { background: #4d3220; border-color: #6b4730; }
+
+  /* Reviews */
+  blockquote { background: #fff; border-left: 5px solid #f0b86e; padding: 18px; border-radius: 6px; }
+  blockquote cite { display: block; margin-top: 8px; font-style: normal; font-weight: bold; }
+
+  /* Hours + location */
+  .info { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 30px; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 8px 0; border-bottom: 1px solid #e6d9c9; }
+  td:last-child { text-align: right; }
+
+  footer { background: #22150d; color: #cdbba8; text-align: center; padding: 20px; font-size: 0.9rem; }
+
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 2rem; }
+    nav { flex-direction: column; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#home" class="logo">☕ Bean &amp; Brew</a>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#specials">Specials</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Visit us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Good coffee. Slow mornings.</h1>
+  <p>Freshly roasted beans, homemade snacks and a quiet corner to sit in. Come in and stay a while.</p>
+  <a class="btn" href="#menu">See our menu</a>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <h2>Our menu</h2>
+    <div class="grid">
+      <div class="card"><div class="icon">☕</div><h3>Filter Coffee</h3><p>South Indian style, strong and frothy.</p><p class="price">₹60</p></div>
+      <div class="card"><div class="icon">🥛</div><h3>Cappuccino</h3><p>Espresso with steamed milk foam.</p><p class="price">₹120</p></div>
+      <div class="card"><div class="icon">🧊</div><h3>Cold Coffee</h3><p>Blended with ice cream and chocolate.</p><p class="price">₹140</p></div>
+      <div class="card"><div class="icon">🥐</div><h3>Butter Croissant</h3><p>Baked fresh every morning.</p><p class="price">₹90</p></div>
+      <div class="card"><div class="icon">🥪</div><h3>Veg Sandwich</h3><p>Grilled with cheese and herbs.</p><p class="price">₹110</p></div>
+      <div class="card"><div class="icon">🍰</div><h3>Chocolate Cake</h3><p>Moist, rich, one slice is never enough.</p><p class="price">₹130</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="special" id="specials">
+  <div class="wrap">
+    <h2>Today's specials</h2>
+    <div class="grid">
+      <div class="card"><div class="icon">🍯</div><h3>Honey Latte</h3><p>Only this week</p><p class="price" style="color:#f0b86e">₹130</p></div>
+      <div class="card"><div class="icon">🎁</div><h3>Coffee + Cake Combo</h3><p>Any coffee with a cake slice</p><p class="price" style="color:#f0b86e">₹199</p></div>
+      <div class="card"><div class="icon">🎓</div><h3>Student Offer</h3><p>10% off with a college ID</p><p class="price" style="color:#f0b86e">Every weekday</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>What our guests say</h2>
+    <div class="grid">
+      <blockquote>The filter coffee tastes just like home. I come here every evening.<cite>Ravi K.</cite></blockquote>
+      <blockquote>Calm place to study, and the croissants are amazing.<cite>Sneha P.</cite></blockquote>
+      <blockquote>Friendly staff and fast service. Loved the honey latte.<cite>Arjun M.</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="background:#f1e7da">
+  <div class="wrap">
+    <h2>Visit us</h2>
+    <div class="info">
+      <div>
+        <h3>Opening hours</h3>
+        <table>
+          <tr><td>Monday – Friday</td><td>8 AM – 10 PM</td></tr>
+          <tr><td>Saturday</td><td>8 AM – 11 PM</td></tr>
+          <tr><td>Sunday</td><td>9 AM – 9 PM</td></tr>
+        </table>
+      </div>
+      <div>
+        <h3>Location</h3>
+        <p>12 Garden Road, MG Road,<br>Vijayawada, Andhra Pradesh</p>
+        <p>📞 +91 98765 43210<br>✉️ hello@beanandbrew.example</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Bean &amp; Brew Café. Made with HTML and CSS.</footer>
+
+</body>
+</html>
